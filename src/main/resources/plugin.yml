@@ -1,0 +1,12 @@
+name: amongUhhPlugin
+version: '1.0-SNAPSHOT'
+main: io.github.amongUhhPlugin.AmongUhhPlugin
+api-version: '1.21'
+authors: [ Xenzis ]
+description: THE GREATEST AMONG UHH PLUGIN
+depend: [Citizens]
+
+commands:
+  deathname:
+    description: Set your death message name
+    usage: /deathname <name>
